@@ -1,0 +1,860 @@
+
+/* =========================================
+   EDUCATION PAGE
+   RAIYANA BATRISYIA
+========================================= */
+
+.education-page {
+    background: #F8F4EE;
+    color: #3B2C24;
+}
+
+/* =========================================
+   EDUCATION HERO
+========================================= */
+
+.education-hero {
+    min-height: 390px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+    padding: 90px 30px;
+    background: #E8DED2;
+    position: relative;
+    overflow: hidden;
+}
+
+.education-hero-content {
+    position: relative;
+    z-index: 2;
+}
+
+.education-hero .eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #92765F;
+    font-weight: 600;
+}
+
+.education-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 8vw, 78px);
+    font-weight: 400;
+    letter-spacing: 2px;
+    line-height: 1;
+    margin: 20px 0;
+}
+
+.education-hero h1 em {
+    color: #92765F;
+    font-weight: 400;
+}
+
+
+/* =========================================
+   EDUCATION TIMELINE - SEPARATE BACKGROUND
+========================================= */
+.education-timeline-section {
+    background: #E8DED2;
+    width: 100%;
+    padding: 100px 8% 60px;
+    margin-top: 80px;
+    border-radius: 0;
+}
+.education-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(35px, 5vw, 40px);
+    font-weight: 400;
+    line-height: 1.1;
+    margin: 18px 0;
+}
+
+.education-heading h2 em {
+    color: #92765F;
+}
+
+.education-heading > p:last-child {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: #8B8178;
+    line-height: 1.8;
+}
+
+
+/* =========================================
+   EDUCATION TIMELINE
+========================================= */
+
+.education-timeline {
+    max-width: 1050px;
+    margin: 0 auto;
+    padding: 0 8% 100px;
+    position: relative;
+}
+
+.education-timeline::before {
+    content: "";
+    position: absolute;
+    left: 50%;
+    top: 0;
+    bottom: 135px;
+    width: 1px;
+    background: linear-gradient(
+        to bottom,
+        transparent,
+        #C4AE99 10%,
+        #C4AE99 90%,
+        transparent
+    );
+    transform: translateX(-50%);
+}
+/* =========================================
+   EDUCATION ITEM
+========================================= */
+
+.education-item {
+    position: relative;
+    width: 100%;
+    margin-bottom: 100px;
+}
+
+.education-item:last-child {
+    margin-bottom: 0;
+}
+
+/* =========================================
+   EDUCATION CARD
+========================================= */
+
+.education-card {
+    width: 82%;
+    margin-left: auto;
+    display: flex;
+    align-items: center;
+    gap: 35px;
+    padding: 20px;
+    background: #FFFCF8;
+    border: 1px solid #E9DED2;
+    box-shadow: 0 12px 35px rgba(75, 54, 39, 0.05);
+    transition: transform 0.4s ease,
+                box-shadow 0.4s ease;
+}
+
+.education-item:nth-child(even) .education-card {
+    margin-left: 0;
+    flex-direction: row-reverse;
+}
+
+.education-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 18px 40px rgba(75, 54, 39, 0.10);
+}
+
+
+/* =========================================
+   EDUCATION PHOTO
+========================================= */
+
+.education-photo {
+    flex: 0 0 43%;
+    height: 280px;
+    position: relative;
+    overflow: hidden;
+    background: #E8DED2;
+}
+
+.education-photo img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    object-fit: cover;
+    transition: transform 0.6s ease;
+}
+
+.education-card:hover .education-photo img {
+    transform: scale(1.06);
+}
+
+/* =========================================
+   EDUCATION INFORMATION
+========================================= */
+
+.education-information {
+    flex: 1;
+    padding: 15px 10px;
+}
+
+.education-stage {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #A1846C;
+    font-weight: 600;
+    margin-bottom: 13px;
+}
+
+.education-information h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 29px;
+    font-weight: 600;
+    line-height: 1.1;
+    margin-bottom: 7px;
+    color: #49372B;
+}
+
+.education-information h3 em {
+    color: #A1846C;
+    font-weight: 400;
+}
+
+.education-information h4 {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    font-weight: 500;
+    color: #A18D7D;
+    margin-bottom: 18px;
+}
+
+.education-information > p:not(.education-stage) {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    line-height: 1.9;
+    color: #81766D;
+    margin-bottom: 14px;
+}
+
+.education-category {
+    display: inline-block;
+    margin-top: 8px;
+    padding: 9px 13px;
+    background: #F1EAE2;
+    color: #92765F;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 0.5px;
+}
+
+
+/* =========================================
+   CURRENT EDUCATION - UITM
+========================================= */
+
+.education-current .education-card {
+    border: 1px solid #C4AE99;
+    background: #FDF9F3;
+}
+
+.education-current .education-number {
+    background: #795F4C;
+    border-color: #795F4C;
+}
+
+.education-current .education-number span {
+    color: #FFFFFF;
+}
+
+.education-current .education-information h3 {
+    color: #795F4C;
+}
+
+/* =========================================
+   CLOSING SECTION
+========================================= */
+
+.education-closing {
+    position: relative;
+    overflow: hidden;
+    text-align: center;
+    padding: 100px 25px 90px;
+    background: #E8DED2;
+}
+
+.education-closing::before,
+.education-closing::after {
+    content: "✿";
+    position: absolute;
+    font-size: 75px;
+    color: #B69A81;
+    opacity: 0.2;
+}
+
+.education-closing::before {
+    top: 25px;
+    left: 10%;
+}
+
+.education-closing::after {
+    bottom: 20px;
+    right: 10%;
+}
+
+.education-closing .eyebrow {
+    margin-bottom: 20px;
+}
+
+.education-closing h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 60px);
+    font-weight: 400;
+    line-height: 1.15;
+    color: #49372B;
+    margin-bottom: 18px;
+}
+
+.education-closing h2 em {
+    color: #92765F;
+}
+
+.education-closing > p:not(.eyebrow) {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #87786B;
+}
+
+.education-closing-flower {
+    display: block;
+    margin-top: 30px;
+    font-size: 27px;
+    color: #A1846C;
+    animation: flowerRotate 8s linear infinite;
+}
+
+@keyframes flowerRotate {
+    from {
+        transform: rotate(0deg);
+    }
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+
+/* =========================================
+   RESPONSIVE DESIGN
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .education-hero {
+        min-height: 300px;
+        padding: 70px 20px;
+    }
+
+    .education-timeline-section {
+        padding: 70px 20px 20px;
+    }
+
+    .education-heading {
+        margin-bottom: 55px;
+    }
+
+    .education-timeline {
+        padding: 0 0 60px 35px;
+    }
+
+    .education-timeline::before {
+        left: 10px;
+    }
+
+    .education-number {
+        left: -25px;
+        top: 20px;
+        width: 35px;
+        height: 35px;
+    }
+
+    .education-card,
+    .education-item:nth-child(even) .education-card {
+        width: 100%;
+        margin-left: 0;
+        flex-direction: column;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .education-photo {
+        width: 100%;
+        flex: none;
+        height: 250px;
+    }
+
+    .education-information {
+        width: 100%;
+        padding: 10px 5px;
+    }
+
+    .education-information h3 {
+        font-size: 27px;
+    }
+
+    .education-item {
+        margin-bottom: 55px;
+    }
+
+    .education-closing {
+        padding: 75px 20px;
+    }
+}
+
+/* =========================================
+   ACADEMIC OVERVIEW TABLE
+========================================= */
+
+.academic-overview {
+    padding: 85px 8% 100px;
+    background: #F8F4EE;
+}
+
+.academic-overview-heading {
+    text-align: center;
+    max-width: 600px;
+    margin: 0 auto 45px;
+}
+
+.academic-overview-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 5vw, 45px);
+    font-weight: 400;
+    color: #49372B;
+    margin: 15px 0;
+}
+
+.academic-overview-heading h2 em {
+    color: #92765F;
+}
+
+.academic-overview-heading > p:last-child {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #87786B;
+}
+
+.academic-table-wrapper {
+    max-width: 1000px;
+    margin: 0 auto;
+    overflow-x: auto;
+    background: #FFFCF8;
+    border: 1px solid #E9DED2;
+    box-shadow: 0 12px 35px rgba(75, 54, 39, 0.05);
+}
+
+.academic-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: 'DM Sans', sans-serif;
+    text-align: left;
+}
+
+.academic-table caption {
+    padding: 22px;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 22px;
+    color: #795F4C;
+    text-align: left;
+}
+
+.academic-table th {
+    background: #E8DED2;
+    color: #49372B;
+    padding: 17px 20px;
+    font-size: 10px;
+    letter-spacing: 1.2px;
+    text-transform: uppercase;
+    font-weight: 600;
+}
+
+.academic-table td {
+    padding: 18px 20px;
+    font-size: 12px;
+    color: #81766D;
+    border-bottom: 1px solid #EDE5DC;
+    line-height: 1.7;
+}
+
+.academic-table tbody tr {
+    transition: background 0.3s ease;
+}
+
+.academic-table tbody tr:hover {
+    background: #F5EEE6;
+}
+
+.academic-table tbody tr:last-child td {
+    border-bottom: none;
+}
+
+.academic-table td:first-child {
+    color: #A1846C;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+}
+
+
+/* =========================================
+   TABLE COLUMN DIVIDERS
+========================================= */
+
+.academic-table th,
+.academic-table td {
+    border-right: 1px solid #E9DED2;
+}
+
+.academic-table th:last-child,
+.academic-table td:last-child {
+    border-right: none;
+}
+
+
+
+/* =========================================
+   INFINITE TYPEWRITER TABLE CAPTION
+========================================= */
+
+.typing-caption {
+    display: inline-block;
+    width: 0;
+    max-width: 100%;
+    overflow: hidden;
+    white-space: nowrap;
+    vertical-align: bottom;
+    border-right: 1px solid #A1846C;
+
+    animation:
+        typing 8s steps(25, end) infinite,
+        blink 0.7s step-end infinite;
+}
+
+@keyframes typing {
+    0% {
+        width: 0;
+    }
+
+    45%, 65% {
+        width: 25ch;
+    }
+
+    100% {
+        width: 0;
+    }
+}
+
+@keyframes blink {
+    50% {
+        border-color: transparent;
+    }
+}
+
+/* =========================================
+   RESPONSIVE TABLE
+========================================= */
+
+@media screen and (max-width: 768px) {
+
+    .academic-overview {
+        padding: 65px 20px 75px;
+    }
+
+    .academic-table {
+        min-width: 650px;
+    }
+
+    .academic-table th,
+    .academic-table td {
+        padding: 15px;
+    }
+
+}
+
+
+/* =========================================
+   SMALL MOBILE
+========================================= */
+
+@media screen and (max-width: 480px) {
+
+    .education-hero h1 {
+        font-size: 55px;
+    }
+
+    .education-photo {
+        height: 210px;
+    }
+
+    .education-information h3 {
+        font-size: 24px;
+    }
+
+    .education-information > p:not(.education-stage) {
+        font-size: 11px;
+    }
+
+    .education-category {
+        font-size: 8px;
+    }
+
+    .education-closing h2 {
+        font-size: 39px;
+    }
+
+}
+
+/* =====================================
+   REDUCED MOTION ACCESSIBILITY
+===================================== */
+
+@media (prefers-reduced-motion: reduce) {
+
+    .typing-caption {
+        width: auto;
+        animation: none;
+        border-right: none;
+    }
+
+    .education-closing-flower {
+        animation: none;
+    }
+
+    .education-card,
+    .education-photo img {
+        transition: none;
+    }
+}
+
+/* =====================================
+   TIMELINE HEADING
+===================================== */
+
+.education-heading {
+    max-width: 900px;
+    margin: 0 auto 85px;
+    text-align: left;
+}
+
+.education-heading .eyebrow {
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #A1846C;
+    margin-bottom: 18px;
+}
+
+.education-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(40px, 5vw, 50px);
+    font-weight: 400;
+    line-height: 1.1;
+    letter-spacing: -1px;
+    color: #49372B;
+    margin: 0 0 20px;
+}
+
+.education-heading h2 em {
+    color: #92765F;
+}
+
+.education-heading > p:last-child {
+    max-width: 650px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    line-height: 2;
+    color: #81766D;
+}
+
+/* =====================================
+   A LETTER TO MY YOUNGER SELF
+===================================== */
+
+.younger-letter-section {
+    padding: 100px 8%;
+    background: #F8F4EE;
+}
+
+/* HEADING */
+
+.younger-letter-heading {
+    max-width: 700px;
+    margin: 0 auto 55px;
+    text-align: center;
+}
+
+.younger-letter-heading .eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #A1846C;
+    margin-bottom: 18px;
+}
+
+.younger-letter-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(35px, 5vw, 40px);
+    font-weight: 400;
+    color: #49372B;
+    line-height: 1.1;
+    margin-bottom: 18px;
+}
+
+.younger-letter-heading h2 em {
+    color: #92765F;
+}
+
+.younger-letter-heading > p:last-child {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    color: #87786B;
+    line-height: 1.8;
+}
+
+/* LETTER PAPER */
+
+.younger-letter-container {
+    max-width: 650px;
+    margin: 0 auto;
+    padding: 35px 45px;
+    background: #FFFCF8;
+    border: 1px solid #E9DED2;
+    box-shadow: 0 15px 40px rgba(75, 54, 39, 0.07);
+    position: relative;
+}
+/* LETTER TOP */
+
+.letter-top {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-bottom: 22px;
+    border-bottom: 1px solid #E9DED2;
+    margin-bottom: 35px;
+}
+
+.letter-date {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 2.5px;
+    color: #A1846C;
+}
+
+.letter-stamp {
+    width: 38px;
+    height: 38px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border: 1px solid #C4AE99;
+    border-radius: 50%;
+    color: #92765F;
+    font-size: 18px;
+}
+
+/* LETTER CONTENT */
+
+.letter-content h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 20px;
+    font-weight: 600;
+    color: #795F4C;
+    margin-bottom: 22px;
+}
+
+.letter-content p {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    line-height: 1.85;
+    color: #716257;
+    margin-bottom: 19px;
+}
+
+.letter-content .letter-highlight {
+    color: #795F4C;
+    font-style: italic;
+    padding-left: 20px;
+    border-left: 2px solid #C4AE99;
+    margin: 28px 0;
+}
+
+/* SIGNATURE */
+
+.letter-signature {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 35px;
+    gap: 5px;
+}
+
+.letter-signature span {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 17px;
+    font-style: italic;
+    color: #87786B;
+}
+
+.letter-signature strong {
+    font-family: 'Allura', cursive;
+    font-size: 20px;
+    font-weight: 400;
+    color: #92765F;
+}
+
+/* LETTER BOTTOM */
+
+.letter-bottom {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    border-top: 1px solid #E9DED2;
+    padding-top: 20px;
+    margin-top: 35px;
+}
+
+.letter-bottom span:first-child {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #A1846C;
+}
+
+.letter-bottom span:last-child {
+    font-size: 20px;
+    color: #B69A81;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .younger-letter-section {
+        padding: 75px 20px;
+    }
+
+    .younger-letter-container {
+        padding: 35px 28px;
+    }
+
+    .letter-content p {
+        font-size: 18px;
+    }
+}
+
+@media screen and (max-width: 480px) {
+
+    .younger-letter-container {
+        padding: 28px 22px;
+    }
+
+    .letter-content h3 {
+        font-size: 24px;
+    }
+
+    .letter-content p {
+        font-size: 16px;
+        line-height: 1.8;
+    }
+
+    .letter-signature strong {
+        font-size: 30px;
+    }
+}

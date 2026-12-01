@@ -1,0 +1,1403 @@
+/* ==================================================
+   RAIYANA | PERSONAL WEBSITE
+   About Me
+   Original beige editorial aesthetic
+================================================== */
+
+
+/* =====================================
+   01. RESET & BASIC SETTINGS
+===================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+:root {
+    --cream: #f8f4ee;
+    --beige: #e8ded2;
+    --soft-beige: #eee5dc;
+    --taupe: #c4ae99;
+    --mocha: #795f4c;
+    --espresso: #44352d;
+    --white: #fffaf4;
+}
+
+body {
+    background: #75685c;
+    color: #44352d;
+    font-family: 'DM Sans', sans-serif;
+    line-height: 1.7;
+    padding: 25px 15px;
+}
+
+
+/* =====================================
+   02. OUTER BACKGROUND
+===================================== */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: -15px;
+
+    background:
+        linear-gradient(
+            rgba(40, 32, 26, .58),
+            rgba(40, 32, 26, .58)
+        ),
+        url("images/raiyana-background.jpeg") center / cover;
+
+    filter: blur(7px);
+    transform: scale(1.05);
+    z-index: -1;
+}
+
+
+/* =====================================
+   03. TOP INFORMATION
+===================================== */
+
+.top-info {
+    max-width: 1150px;
+    margin: 0 auto 18px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    color: var(--white);
+
+    font-size: 10px;
+    letter-spacing: 1.5px;
+}
+
+
+/* =====================================
+   04. MAIN WEBSITE CONTAINER
+===================================== */
+
+.website-container {
+    max-width: 1100px;
+    margin: auto;
+
+    background: var(--cream);
+
+    border: 3px solid #403128;
+    border-radius: 16px;
+
+    overflow: hidden;
+
+    box-shadow: 0 15px 50px rgba(0, 0, 0, .25);
+}
+
+.navbar {
+    min-height: 72px;
+        padding: 15px 35px;
+    
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+    
+        gap: 20px;
+    
+        background: var(--cream);
+}
+
+.logo {
+    font-family: "DM Sans", sans-serif;
+        font-size: 19px;
+        font-weight: 600;
+        letter-spacing: 3px;
+    
+        color: var(--espresso);
+        text-decoration: none;
+        white-space: nowrap;
+}
+
+.logo span,
+.footer-logo span {
+    color: #a88970;
+}
+
+.navbar nav {
+    display: flex;
+        align-items: center;
+        flex-wrap: wrap;
+        gap: 19px;
+}
+
+.navbar nav a {
+    color: #78685b;
+        font-size: 11px;
+        text-decoration: none;
+        transition: .3s;
+}
+
+.navbar nav a:hover,
+.navbar nav a.active,
+.navbar nav a[aria-current="page"] {
+    color: #a17c60;
+}
+
+.eyebrow {
+    font-size: 9px;
+        letter-spacing: 2.5px;
+        color: #9a806b;
+}
+
+.footer {
+    background: #e7dbcf;
+        padding: 40px 40px 20px;
+        text-align: center;
+}
+
+.footer-logo {
+    font-size: 20px;
+        font-weight: 600;
+        letter-spacing: 3px;
+        text-decoration: none;
+        color: var(--espresso);
+}
+
+.footer > p {
+    font-family: "Allura", cursive;
+        font-size: 22px;
+        color: #806d5e;
+        margin-top: 10px;
+}
+
+.footer-bottom {
+    display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-top: 30px;
+        padding-top: 15px;
+        border-top: 1px solid #d0bfae;
+        font-size: 9px;
+        letter-spacing: 1px;
+        color: #806d5e;
+}
+
+.footer-bottom a {
+    text-decoration: none;
+        color: #806d5e;
+}
+
+.biodata-hero {
+    position: relative;
+        min-height: 320px;
+    
+        display: flex;
+        flex-direction: column;
+        justify-content: center;
+        align-items: center;
+    
+        text-align: center;
+        padding: 65px 25px;
+    
+        background: var(--beige);
+}
+
+.biodata-hero .eyebrow {
+    font-size: 10px;
+        letter-spacing: 3px;
+        color: var(--mocha);
+        margin-bottom: 15px;
+}
+
+.biodata-hero h1 {
+    font-family: "Cormorant Garamond", serif;
+        font-size: clamp(48px, 7vw, 75px);
+        font-weight: 400;
+        line-height: 1;
+        color: var(--espresso);
+}
+
+.biodata-hero h1 span {
+    display: block;
+        font-family: "Allura", cursive;
+        font-size: 1.15em;
+        color: #a88970;
+}
+
+.biodata-hero > p:not(.eyebrow) {
+    font-size: 12px;
+        color: #806f62;
+        margin-top: 20px;
+}
+
+.biodata-section {
+    background: var(--cream);
+        padding: 90px 7%;
+}
+
+.biodata-grid {
+    display: grid;
+        grid-template-columns: .85fr 1.15fr;
+        align-items: center;
+        gap: 65px;
+    
+        max-width: 1000px;
+        margin: 0 auto;
+}
+
+.biodata-image {
+    width: 100%;
+        text-align: center;
+}
+
+.biodata-image figure {
+    margin: 0;
+}
+
+.biodata-image img {
+    width: 100%;
+        height: 490px;
+        object-fit: cover;
+        object-position: center top;
+        display: block;
+        border-radius: 180px 180px 5px 5px;
+}
+
+.biodata-image figcaption {
+    font-family: "Cormorant Garamond", serif;
+        font-size: 19px;
+        font-style: italic;
+        color: var(--mocha);
+        margin-top: 18px;
+}
+
+.biodata-content {
+    color: var(--espresso);
+}
+
+.biodata-content h2 {
+    font-family: "Cormorant Garamond", serif;
+        font-size: 55px;
+        line-height: 1.05;
+        font-weight: 400;
+        color: var(--espresso);
+        margin: 0 0 25px;
+}
+
+.biodata-content > p:not(.eyebrow):not(.letter-signature):not(.handwritten) {
+    font-size: 15px;
+        line-height: 1.9;
+        color: #75665B;
+        margin-bottom: 15px;
+        text-align: justify;
+}
+
+.handwritten {
+    font-family: "Allura", cursive !important;
+        font-size: 22px;
+        color: #9b7b63;
+        line-height: 1.2;
+        font-weight: 400;
+        font-style: normal;
+        margin: 15px 0;
+}
+
+.quick-facts {
+    background: var(--soft-beige);
+        padding: 65px 8%;
+}
+
+.quick-facts h2 {
+    font-family: "Cormorant Garamond", serif;
+        font-size: 38px;
+        font-weight: 400;
+        text-align: center;
+        margin-bottom: 35px;
+}
+
+.facts-grid {
+    display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+}
+
+.fact-item {
+    text-align: center;
+        padding: 25px 12px;
+        background: var(--cream);
+        border: 1px solid #e5d9cd;
+}
+
+.fact-item span {
+    display: block;
+        font-size: 9px;
+        letter-spacing: 2px;
+        color: #a18a76;
+        text-transform: uppercase;
+        margin-bottom: 12px;
+}
+
+.fact-item p {
+    font-family: "Cormorant Garamond", serif;
+        font-size: 17px;
+        color: var(--espresso);
+}
+
+.things-section {
+    background: var(--cream);
+        padding: 75px 7%;
+}
+
+.things-section .section-heading .eyebrow {
+        font-size: 10px;
+        letter-spacing: 3px;
+}
+
+.things-grid {
+    display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 18px;
+}
+
+.thing-card {
+    background: var(--soft-beige);
+        padding: 28px;
+        border: 1px solid #e5d9cd;
+        transition: .3s;
+}
+
+.thing-card:hover {
+    transform: translateY(-4px);
+        box-shadow: 0 10px 25px rgba(73, 56, 47, .08);
+}
+
+.thing-card .card-number {
+    font-size: 10px;
+        color: #a88970;
+        letter-spacing: 2px;
+}
+
+.thing-card h3 {
+    font-family: "Cormorant Garamond", serif;
+        font-size: 25px;
+        font-weight: 500;
+        margin: 12px 0 8px;
+}
+
+.thing-card p {
+    font-size: 12px;
+        color: #75665b;
+}
+
+@media (max-width: 768px) {
+  body {
+      padding: 10px;
+  }
+  .top-info {
+      font-size: 7px;
+              letter-spacing: .7px;
+  }
+  .navbar {
+      flex-direction: column;
+              padding: 20px 12px;
+  }
+  .navbar nav {
+      justify-content: center;
+              gap: 12px;
+  }
+  .navbar nav a {
+      font-size: 10px;
+  }
+  .footer-bottom {
+      flex-wrap: wrap;
+              justify-content: center;
+              gap: 15px;
+  }
+}
+
+.footer .copyright {
+    font-family: "DM Sans", sans-serif;
+        font-size: 9px;
+        font-weight: 400;
+        letter-spacing: 1px;
+        color: #806d5e;
+        margin-top: 10px;
+}
+
+img {
+    max-width: 100%;
+}
+
+button,
+input,
+textarea,
+select {
+    font: inherit;
+}
+
+::selection {
+    background: #d9c7b6;
+        color: #44352d;
+}
+
+main {
+    width: 100%;
+}
+
+/* =====================================
+   05.1 LIVE SEARCH
+===================================== */
+
+.nav-search {
+    position: relative;
+    display: flex;
+    align-items: center;
+    flex-shrink: 0;
+}
+
+.search-toggle {
+    width: 35px;
+    height: 35px;
+    border: 1px solid #d8c8b8;
+    border-radius: 50%;
+    background: transparent;
+    color: #795f4c;
+    cursor: pointer;
+    transition: .3s;
+}
+
+.search-toggle:hover {
+    background: #e8ded2;
+    transform: scale(1.05);
+}
+
+.search-box {
+    display: none;
+    position: absolute;
+    top: 48px;
+    right: 0;
+    width: 280px;
+    background: #f8f4ee;
+    border: 1px solid #d8c8b8;
+    border-radius: 14px;
+    padding: 14px;
+    box-shadow: 0 12px 30px rgba(68, 53, 45, .15);
+    z-index: 1000;
+}
+
+.search-box.show {
+    display: block;
+    animation: searchAppear .25s ease;
+}
+
+@keyframes searchAppear {
+    from {
+        opacity: 0;
+        transform: translateY(-8px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.search-box input {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #d8c8b8;
+    border-radius: 9px;
+    background: #fff;
+    color: #44352d;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    outline: none;
+}
+
+.search-box input:focus {
+    border-color: #a88970;
+}
+
+.search-results {
+    margin-top: 10px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+.search-result {
+    display: flex;
+    align-items: center;
+    gap: 10px;
+    padding: 11px;
+    margin-bottom: 4px;
+    color: #44352d;
+    text-decoration: none;
+    border-radius: 9px;
+    transition: .25s;
+}
+
+.search-result:hover {
+    background: #e8ded2;
+    padding-left: 15px;
+}
+
+.search-result i {
+    color: #a88970;
+    font-size: 14px;
+}
+
+.search-result strong {
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+}
+
+.search-result small {
+    display: block;
+    margin-top: 4px;
+    color: #8b7868;
+    font-size: 10px;
+}
+
+.search-empty {
+    padding: 15px 8px;
+    text-align: center;
+    color: #8b7868;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+}
+
+.search-hint {
+    padding: 8px 5px 2px;
+    color: #a18d7b;
+    font-size: 10px;
+    text-align: center;
+}
+
+/* RESPONSIVE SEARCH */
+
+@media (max-width: 900px) {
+    .navbar {
+        flex-wrap: wrap;
+    }
+
+    .nav-search {
+        margin-left: auto;
+    }
+
+    .search-box {
+        right: 0;
+    }
+}
+
+@media (max-width: 480px) {
+    .search-box {
+        width: min(280px, 85vw);
+    }
+}
+
+/* GENERAL SETTINGS */
+
+.about-page {
+    --about-cream: #f8f4ee;
+    --about-beige: #e8ded2;
+    --about-taupe: #c4ae99;
+    --about-mocha: #795f4c;
+    --about-espresso: #44352d;
+    --about-white: #fffaf4;
+}
+
+.about-page .about-eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 2.5px;
+    font-weight: 600;
+    color: var(--about-mocha);
+    margin-bottom: 18px;
+}
+
+.about-page h1,
+.about-page h2,
+.about-page h3 {
+    font-family: 'Cormorant Garamond', serif;
+    color: var(--about-espresso);
+    font-weight: 500;
+}
+
+.about-page p {
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* ==========================================
+   04. THINGS I LOVE — MOODBOARD
+========================================== */
+
+.about-moodboard-section {
+    padding: 100px 8%;
+}
+
+.about-moodboard {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px 25px;
+    align-items: start;
+}
+
+.mood-card {
+    background: var(--about-white);
+    border: 1px solid rgba(121, 95, 76, 0.13);
+    padding: 12px;
+    transition: transform 0.3s ease;
+}
+
+.mood-card:hover {
+    transform: translateY(-5px);
+}
+
+.mood-card:nth-child(even) {
+    margin-top: 35px;
+}
+
+.mood-visual {
+    height: 210px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    overflow: hidden;
+}
+
+.green-visual {
+    background: #dce2d5;
+}
+
+.visual-leaf {
+    font-size: 105px;
+    color: #73856b;
+    transform: rotate(-15deg);
+}
+
+.visual-caption {
+    position: absolute;
+    bottom: 15px;
+    right: 15px;
+    font-family: 'Allura', cursive;
+    font-size: 23px;
+    color: #52644b;
+}
+
+.reading-visual {
+    background: #e8ded2;
+}
+
+.book-symbol {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 58px;
+    letter-spacing: 5px;
+    color: #795f4c;
+    transform: rotate(-7deg);
+}
+
+.book-decoration {
+    position: absolute;
+    right: 35px;
+    top: 25px;
+    font-size: 35px;
+    color: #a58c75;
+}
+
+.music-visual {
+    background: #e9e0d9;
+    flex-direction: column;
+}
+
+.music-symbol {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 105px;
+    color: #795f4c;
+    line-height: 1;
+}
+
+.music-caption {
+    font-family: 'Allura', cursive;
+    font-size: 24px;
+    color: #795f4c;
+}
+
+.shopping-visual {
+    background: #eee8df;
+}
+
+.shopping-symbol {
+    font-family: 'Allura', cursive;
+    font-size: 48px;
+    color: #795f4c;
+    transform: rotate(-6deg);
+}
+
+.shopping-decoration {
+    position: absolute;
+    top: 25px;
+    right: 30px;
+    font-size: 35px;
+    color: #b79c85;
+}
+
+.mood-card-info {
+    padding: 20px 12px 15px;
+}
+
+.mood-card-info > span {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 1.5px;
+    color: var(--about-mocha);
+}
+
+.mood-card-info h3 {
+    font-size: 31px;
+    margin: 7px 0;
+}
+
+.mood-card-info p {
+    font-size: 10px;
+    line-height: 1.8;
+    color: #75685c;
+}
+
+.artist-list {
+    margin-top: 13px;
+    padding-top: 12px;
+    border-top: 1px solid #e6dcd1;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    line-height: 1.8;
+    color: var(--about-mocha);
+}
+
+
+/* ==========================================
+   25. ELEGANT ITALIC HEADING ACCENTS
+   Restore the earlier "Things I love" look:
+   Cormorant Garamond with a soft italic accent,
+   not the Allura handwritten script.
+========================================== */
+
+.about-page h1 em,
+.about-page h2 em,
+.about-page h3 em,
+.back-home h2 em,
+.section-heading h2 em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--mocha);
+}
+
+/* Keep the centered "Things I love" heading refined and consistent */
+.section-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 43px;
+    font-weight: 400;
+    font-style: normal;
+}
+
+.section-heading h2 em {
+    font-style: italic;
+    color: #a88970;
+}
+/* Keep all About headings clean and consistent */
+.biodata-hero h1 em,
+.biodata-content h2 em {
+    font-family: 'Cormorant Garamond', serif;
+    font-style: italic;
+    font-weight: 400;
+    color: var(--mocha);
+}
+
+/* ==========================================
+   DREAM DESTINATIONS — PINTEREST EDITORIAL
+========================================== */
+
+.dream-section {
+    position: relative;
+    width: 100%;
+    padding: 90px 30px;
+    text-align: center;
+    background: #eee5dc;
+    overflow: hidden;
+}
+
+/* SECTION HEADING */
+
+.dream-heading {
+    max-width: 600px;
+    margin: 0 auto;
+}
+
+.dream-heading .about-eyebrow {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #9a806b;
+    margin-bottom: 18px;
+}
+
+.dream-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(38px, 5vw, 55px);
+    font-weight: 400;
+    line-height: 1.1;
+    color: #44352d;
+}
+
+.dream-heading h2 em {
+    font-style: italic;
+    color: #a88970;
+}
+
+.dream-heading > p:last-child {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 11px;
+    letter-spacing: .3px;
+    color: #827164;
+    margin-top: 15px;
+}
+
+/* IMAGE FRAME */
+
+.dream-map-frame {
+    position: relative;
+    width: 480px;
+    max-width: 100%;
+    margin: 40px auto 0;
+    padding: 12px;
+
+    background: #fffaf4;
+    border: 1px solid #d9c8b8;
+
+    box-shadow:
+        0 4px 10px rgba(68, 53, 45, .04),
+        0 15px 35px rgba(68, 53, 45, .10);
+
+    transition:
+        transform .35s ease,
+        box-shadow .35s ease;
+}
+
+/* subtle Pinterest-style lift */
+
+.dream-map-frame:hover {
+    transform: translateY(-5px);
+
+    box-shadow:
+        0 8px 15px rgba(68, 53, 45, .05),
+        0 22px 45px rgba(68, 53, 45, .14);
+}
+
+/* IMAGE */
+
+.dream-map-image {
+    display: block;
+    width: 100%;
+    height: auto;
+}
+
+/* SMALL DECORATIVE CAPTION */
+
+.dream-map-frame::after {
+    content: "A LITTLE WISHLIST OF PLACES ♡";
+
+    display: block;
+
+    padding: 14px 5px 5px;
+
+    font-family: 'DM Sans', sans-serif;
+    font-size: 8px;
+    letter-spacing: 2px;
+    color: #9a806b;
+
+    text-align: center;
+}
+
+/* MOBILE RESPONSIVE */
+
+@media (max-width: 600px) {
+
+    .dream-section {
+        padding: 65px 20px;
+    }
+
+    .dream-heading h2 {
+        font-size: 38px;
+    }
+
+    .dream-heading > p:last-child {
+        font-size: 10px;
+    }
+
+    .dream-map-frame {
+        width: 100%;
+        margin-top: 30px;
+        padding: 8px;
+    }
+
+    .dream-map-frame::after {
+        font-size: 7px;
+        letter-spacing: 1.5px;
+        padding-top: 12px;
+	}
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 480px) {
+
+    .little-reminders-section {
+        padding: 60px 20px;
+    }
+
+    .little-reminders-content {
+        padding: 30px 22px;
+    }
+
+.custom-marker li {
+    font-size: 12px;
+    }
+}
+/* A FEW LITTLE REMINDERS */
+
+.little-reminders-section {
+    padding: 85px 8%;
+    background: #f8f4ee;
+}
+
+.little-reminders-content {
+    max-width: 680px;
+    margin: 0 auto;
+    padding: 45px 50px;
+    background: #FFFCF8;
+    border: 1px solid rgba(121, 95, 76, 0.13);
+    border-radius: 8px;
+}
+
+.little-reminders-content h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(36px, 5vw, 48px);
+    font-weight: 400;
+    color: #49372B;
+    margin: 15px 0;
+}
+
+.little-reminders-content h2 em {
+    font-style: italic;
+    color: #92765F;
+}
+
+.reminders-intro {
+    font-family: 'DM Sans', sans-serif;
+    font-size: 12px;
+    line-height: 1.8;
+    color: #87786B;
+    margin-bottom: 25px;
+}
+.custom-marker {
+    list-style: none;
+    padding: 0;
+}
+
+.custom-marker li {
+    position: relative;
+    padding-left: 25px;
+    margin-bottom: 15px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 14px;
+    line-height: 1.7;
+    color: #44352D;
+}
+
+.custom-marker li::before {
+    content: "♡";
+    position: absolute;
+    left: 0;
+    color: #A88970;
+    font-size: 14px;
+}
+
+
+/* =========================================
+   FAVOURITE ARTISTS - VINYL RECORD DESIGN
+========================================= */
+
+.artists-section {
+    padding: 85px 8%;
+    background: #F8F4EE;
+}
+
+.artists-section .section-heading {
+    margin-bottom: 45px;
+}
+
+/* MAIN LAYOUT */
+
+.artists-content {
+    display: grid;
+    grid-template-columns: 1fr 380px;
+    align-items: center;
+    gap: 55px;
+    max-width: 950px;
+    margin: 0 auto;
+}
+
+/* ARTIST TRACKLIST */
+
+.artists-tracklist {
+    width: 100%;
+}
+
+.tracklist-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #a68b75;
+    margin-bottom: 22px;
+}
+
+/* ORDERED LIST */
+
+.artists-list {
+    padding-left: 28px;
+    margin: 0;
+    color: #44352d;
+    font-family: 'DM Sans', sans-serif;
+}
+
+.artists-list li {
+    padding: 17px 12px;
+    padding-left: 8px;
+    border-bottom: 1px solid #d8c9bb;
+    font-size: 15px;
+}
+
+.artists-list li::marker {
+    color: #a68b75;
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 18px;
+}
+
+/* VINYL RECORD */
+
+.vinyl-record {
+    width: 330px;
+    height: 330px;
+    border-radius: 50%;
+
+    background:
+    radial-gradient(
+        circle at 30% 25%,
+        rgba(255,255,255,0.18),
+        transparent 28%
+    ),
+    repeating-radial-gradient(
+        circle,
+        #171313 0px,
+        #171313 3px,
+        #49413e 4px,
+        #171313 6px
+    );
+
+    box-shadow:
+        0 18px 35px rgba(40, 25, 20, 0.25),
+        inset 0 0 15px rgba(255,255,255,0.12);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+}
+
+/* DECORATIVE STARS */
+
+.vinyl-record::before {
+    content: "✦";
+    position: absolute;
+    top: 10%;
+    left: 13%;
+
+    font-size: 82px;
+    color: #963b38;
+
+    -webkit-text-stroke: 2px #e8d9ca;
+
+    text-shadow:
+        2px 3px 0 #5b2524,
+        0 0 8px rgba(255,255,255,0.3);
+
+    transform: rotate(-15deg);
+    z-index: 2;
+}
+
+.vinyl-record::after {
+    content: "✦";
+    position: absolute;
+    bottom: 19%;
+    left: 7%;
+
+    font-size: 43px;
+    color: #963b38;
+
+    -webkit-text-stroke: 1.5px #e8d9ca;
+
+    text-shadow:
+        2px 2px 0 #5b2524,
+        0 0 6px rgba(255,255,255,0.3);
+
+    transform: rotate(12deg);
+    z-index: 2;
+}
+
+/* VINYL CENTRE LABEL */
+
+.vinyl-label {
+    width: 125px;
+    height: 125px;
+    border-radius: 50%;
+
+    background: #963b38;
+    border: 4px solid #241c1a;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    position: relative;
+    z-index: 1;
+}
+
+/* CENTRE HOLE */
+
+.vinyl-hole {
+    width: 10px;
+    height: 10px;
+    border-radius: 50%;
+    background: #f8f4ee;
+}
+
+/* SPINNING ANIMATION */
+
+@keyframes spin-vinyl {
+    from {
+        transform: rotate(0deg);
+    }
+
+    to {
+        transform: rotate(360deg);
+    }
+}
+
+/* MOBILE RESPONSIVE */
+
+@media screen and (max-width: 768px) {
+
+    .artists-content {
+        grid-template-columns: 1fr;
+        gap: 40px;
+    }
+
+    .vinyl-record {
+        width: 260px;
+        height: 260px;
+    }
+
+    .vinyl-label {
+        width: 105px;
+        height: 105px;
+    }
+
+    .artists-section {
+        padding: 65px 7%;
+    }
+
+}
+
+/* FLOATING MUSIC NOTES */
+
+.vinyl-wrapper::before {
+    content: "♪";
+    position: absolute;
+    top: 5%;
+    right: 5%;
+
+    font-size: 48px;
+    color: #963b38;
+
+    animation: float-note 3s ease-in-out infinite;
+}
+
+.vinyl-wrapper::after {
+    content: "♫";
+    position: absolute;
+    bottom: 8%;
+    left: 2%;
+
+    font-size: 38px;
+    color: #a68b75;
+
+    animation: float-note 4s ease-in-out infinite;
+    animation-delay: 1s;
+}
+
+@keyframes float-note {
+    0%, 100% {
+        transform: translateY(0) rotate(-10deg);
+    }
+
+    50% {
+        transform: translateY(-15px) rotate(10deg);
+    }
+}
+.vinyl-record:hover {
+    transform: scale(1.04);
+    animation-play-state: paused;
+    box-shadow:
+        0 22px 45px rgba(40, 25, 20, 0.3),
+        0 0 20px rgba(150, 59, 56, 0.15);
+}
+
+/* VINYL SPIN CONTROL */
+
+.vinyl-record {
+    animation: none;
+}
+
+.vinyl-record.playing {
+    animation: spin-vinyl 8s linear infinite;
+}
+
+/* CLICKABLE VINYL */
+
+.vinyl-trigger {
+    border: none;
+    padding: 0;
+    background: transparent;
+    border-radius: 50%;
+    cursor: pointer;
+    line-height: 0;
+}
+
+/* VINYL DEFAULT STATE */
+
+.vinyl-record {
+    animation: none;
+    transition: box-shadow 0.3s ease;
+}
+
+/* HOVER EFFECT */
+
+.vinyl-trigger:hover .vinyl-record {
+    box-shadow:
+        0 22px 45px rgba(40, 25, 20, 0.3),
+        0 0 20px rgba(150, 59, 56, 0.2);
+}
+
+/* KEYBOARD ACCESSIBILITY */
+
+.vinyl-trigger:focus-visible {
+    outline: 3px solid #963b38;
+    outline-offset: 8px;
+}
+
+/* SONG INFORMATION */
+
+.song-information h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 27px;
+    margin: 0;
+}
+
+.song-information p {
+    font-size: 13px;
+    margin: 5px 0;
+}
+
+.song-information small {
+    font-size: 10px;
+    color: #a68b75;
+    letter-spacing: 1px;
+}
+
+/* MOBILE SPACING */
+
+@media screen and (max-width: 768px) {
+
+    .biodata-section,
+    .quick-facts,
+    .things-section,
+    .artists-section,
+    .dream-section,
+    .little-reminders-section {
+        padding-top: 65px;
+        padding-bottom: 65px;
+    }
+
+    .section-heading {
+        margin-bottom: 30px;
+	}
+}
+
+/* ==========================================
+   FAVOURITE ARTISTS — BACKGROUND IMAGE
+========================================== */
+
+.artists-section {
+    background-image:
+        linear-gradient(
+            rgba(248, 244, 238, 0.10),
+            rgba(248, 244, 238, 0.10)
+        ),
+        url("images/background.jpg");
+
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.artists-content {
+    background: rgba(248, 244, 238, 0.85);
+    border-radius: 20px;
+    padding: 30px;
+}
+
+.artists-section .section-heading {
+    color: #44352D;
+}
+.vinyl-wrapper {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 22px;
+}
+/* =====================================
+   FIX NAVBAR ALIGNMENT
+===================================== */
+
+.navbar {
+    display: grid;
+    grid-template-columns: 1fr auto 1fr;
+    align-items: center;
+}
+
+.navbar nav {
+    justify-self: center;
+    margin-left: 0;
+}
+
+.nav-search {
+    justify-self: end;
+    margin-left: 0;
+    flex-shrink: 0;
+}

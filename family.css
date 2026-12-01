@@ -1,0 +1,778 @@
+
+/* ==========================================
+   FAMILY PAGE
+   RAIYANA BATRISYIA
+   VINTAGE SCRAPBOOK EDITION
+========================================== */
+
+.family-page {
+    background: #F8F4EE;
+    color: #3B2C24;
+    font-family: 'DM Sans', sans-serif;
+}
+
+/* ==========================================
+   04. NAVIGATION
+========================================== */
+
+.family-page .navbar {
+    min-height: 72px;
+    padding: 15px 35px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 20px;
+    background: #F8F4EE;
+    border-bottom: 1px solid #E8DED2;
+}
+
+.family-page .logo {
+    font-size: 19px;
+    font-weight: 600;
+    letter-spacing: 3px;
+    color: #3B2C24;
+    text-decoration: none;
+    white-space: nowrap;
+}
+
+.family-page .logo span {
+    color: #A17C60;
+}
+
+.family-page .nav-links {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 19px;
+}
+
+.family-page .nav-links a {
+    position: relative;
+    color: #78685B;
+    font-size: 11px;
+    text-decoration: none;
+    transition: .3s ease;
+}
+
+.family-page .nav-links a:hover,
+.family-page .nav-links a.active {
+    color: #A17C60;
+}
+
+.family-page .nav-links a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: -5px;
+    width: 0;
+    height: 1px;
+    background: #A17C60;
+    transition: width .3s ease;
+}
+
+.family-page .nav-links a:hover::after,
+.family-page .nav-links a.active::after {
+    width: 100%;
+}
+
+/* ==========================================
+   05. FAMILY HERO - SCRAPBOOK COVER
+========================================== */
+
+.family-page .family-hero {
+    padding: 75px 8% 65px;
+    text-align: center;
+    background: #E8DED2;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Decorative circles */
+
+.family-page .family-hero::before {
+    content: "♡";
+    position: absolute;
+    top: 35px;
+    left: 9%;
+    font-family: 'Allura', cursive;
+    font-size: 65px;
+    color: rgba(121,95,76,.25);
+    transform: rotate(-15deg);
+}
+
+.family-page .family-hero::after {
+    content: "memories to keep";
+    position: absolute;
+    right: 7%;
+    bottom: 35px;
+    font-family: 'Allura', cursive;
+    font-size: 25px;
+    color: #92765F;
+    transform: rotate(-8deg);
+}
+
+.family-page .family-hero .section-label {
+    font-size: 10px;
+    letter-spacing: 3px;
+    font-weight: 600;
+    color: #92765F;
+    margin-bottom: 15px;
+}
+
+.family-page .family-hero h1 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(55px, 8vw, 78px);
+    font-weight: 400;
+    color: #3B2C24;
+    margin-bottom: 12px;
+}
+
+.family-page .family-hero h1 span {
+    color: #92765F;
+}
+
+.family-page .family-subtitle {
+    font-size: 12px;
+    color: #78685B;
+    margin-bottom: 38px;
+}
+
+/* Main photograph frame */
+
+.family-page .family-hero-image {
+    max-width: 760px;
+    height: 410px;
+    margin: auto;
+    padding: 12px;
+    background: #F8F4EE;
+    border: 1px solid rgba(121,95,76,.2);
+    box-shadow: 0 12px 30px rgba(59,44,36,.13);
+    transform: rotate(-1deg);
+    overflow: hidden;
+}
+
+.family-page .family-hero-image img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .6s ease;
+}
+
+.family-page .family-hero-image:hover img {
+    transform: scale(1.04);
+}
+
+.family-page .image-caption {
+    font-family: 'Allura', cursive;
+    font-size: 25px;
+    color: #795F4C;
+    margin-top: 22px;
+}
+
+/* ==========================================
+   FAMILY INTRODUCTION
+========================================== */
+
+.family-page .family-intro {
+    padding: 85px 8% 75px;
+    text-align: center;
+    background: #E8DED2;
+    position: relative;
+}
+
+.family-page .family-intro::before {
+    content: "A LITTLE MEMORY BOOK";
+    display: block;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 9px;
+    letter-spacing: 3px;
+    color: #92765F;
+    margin-bottom: 22px;
+}
+
+.family-page .family-intro h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: clamp(42px, 5vw, 58px);
+    font-weight: 400;
+    color: #3B2C24;
+    margin-bottom: 35px;
+}
+
+.family-page .family-intro h2 em {
+    color: #795F4C;
+    font-style: italic;
+}
+
+/* ==========================================
+   07. FAMILY SECTIONS
+========================================== */
+
+.family-page .family-section {
+    max-width: 100%;
+    margin: 0 auto;
+    padding: 75px 8%;
+    background: #F3EAE0;
+}
+
+.family-page .family-section:nth-of-type(even) {
+    background: #F8F4EE;
+}
+
+.family-page .family-heading {
+    margin-bottom: 35px;
+    text-align: center;
+}
+
+.family-page .family-heading span {
+    font-size: 10px;
+    letter-spacing: 3px;
+    color: #A17C60;
+}
+
+.family-page .family-heading h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 45px;
+    font-weight: 400;
+    color: #3B2C24;
+    margin-top: 10px;
+}
+
+/* ==========================================
+   08. PARENTS - MEMORY LETTER
+========================================== */
+
+.family-page .family-feature {
+    display: grid;
+    grid-template-columns: 1.05fr .95fr;
+    align-items: center;
+    gap: 35px;
+    background: #E8DED2;
+    padding: 25px;
+    border: 1px solid rgba(121,95,76,.15);
+}
+
+.family-page .family-photo {
+    height: 400px;
+    padding: 10px;
+    background: #F8F4EE;
+    box-shadow: 0 8px 20px rgba(59,44,36,.12);
+    overflow: hidden;
+    transform: rotate(-1deg);
+}
+
+.family-page .family-photo img {
+    display: block;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.family-page .family-photo:hover img {
+    transform: scale(1.04);
+}
+
+.family-page .family-description {
+    padding: 25px;
+}
+
+.family-page .family-description::before {
+    content: "WITH LOVE, ALWAYS ♡";
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #A17C60;
+    margin-bottom: 18px;
+}
+
+.family-page .family-description h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 38px;
+    font-weight: 400;
+    color: #3B2C24;
+    margin-bottom: 20px;
+}
+
+.family-page .family-description p {
+    font-size: 12px;
+    line-height: 2.1;
+    color: #78685B;
+}
+
+.family-page .family-description .small-note {
+    font-family: 'Allura', cursive;
+    font-size: 25px;
+    color: #92765F;
+    margin-top: 22px;
+}
+
+/* ==========================================
+   09. SIBLINGS - PHOTO ALBUM
+========================================== */
+
+.family-page .family-paragraph {
+    max-width: 700px;
+    margin: 0 auto 35px;
+    font-size: 12px;
+    line-height: 2;
+    text-align: center;
+    color: #78685B;
+}
+
+.family-page .siblings-gallery {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 35px;
+}
+
+.family-page .sibling-card {
+    background: #F8F4EE;
+    padding: 13px 13px 20px;
+    border: 1px solid rgba(121,95,76,.15);
+    box-shadow: 0 8px 20px rgba(59,44,36,.09);
+    overflow: hidden;
+    transition: .3s ease;
+}
+
+.family-page .sibling-card:nth-child(odd) {
+    transform: rotate(-1.5deg);
+}
+
+.family-page .sibling-card:nth-child(even) {
+    transform: rotate(1.5deg);
+}
+
+.family-page .sibling-card:hover {
+    transform: translateY(-6px) rotate(0deg);
+}
+
+.family-page .sibling-card img {
+    display: block;
+    width: 100%;
+    height: 340px;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.family-page .sibling-card p {
+    font-family: 'Allura', cursive;
+    font-size: 24px;
+    text-align: center;
+    color: #795F4C;
+    margin: 16px 0 0;
+}
+
+/* ==========================================
+   10. FAMILY MOMENTS - MEMORY COLLAGE
+========================================== */
+
+.family-page .moments-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.family-page .moment-card {
+    background: #F8F4EE;
+    padding: 12px 12px 20px;
+    border: 1px solid rgba(121,95,76,.15);
+    box-shadow: 0 7px 20px rgba(59,44,36,.08);
+    overflow: hidden;
+    transition: .3s ease;
+}
+
+.family-page .moment-card:nth-child(2) {
+    transform: translateY(15px) rotate(1deg);
+}
+
+.family-page .moment-card:hover {
+    transform: translateY(-5px) rotate(0deg);
+}
+
+.family-page .moment-card img {
+    display: block;
+    width: 100%;
+    height: 270px;
+    object-fit: cover;
+    transition: .5s ease;
+}
+
+.family-page .moment-card:hover img {
+    transform: scale(1.04);
+}
+
+.family-page .moment-card span {
+    display: block;
+    font-size: 9px;
+    letter-spacing: 2px;
+    color: #A17C60;
+    margin: 16px 5px 5px;
+}
+
+.family-page .moment-card h3 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 25px;
+    font-weight: 400;
+    color: #3B2C24;
+    margin: 5px;
+}
+
+/* ==========================================
+   11. CLOSING SECTION
+========================================== */
+
+.family-page .family-closing {
+    padding: 75px 20px;
+    text-align: center;
+    background: #E8DED2;
+}
+
+.family-page .family-closing h2 {
+    font-family: 'Cormorant Garamond', serif;
+    font-size: 39px;
+    font-weight: 400;
+    color: #3B2C24;
+}
+
+.family-page .family-closing p {
+    font-family: 'Allura', cursive;
+    font-size: 27px;
+    color: #795F4C;
+    margin-top: 12px;
+}
+
+/* ==========================================
+   12. RESPONSIVE DESIGN
+========================================== */
+
+@media screen and (max-width: 900px) {
+
+    .family-page .family-section {
+        padding: 60px 6%;
+    }
+
+    .family-page .family-feature {
+        gap: 20px;
+    }
+
+    .family-page .family-photo {
+        height: 350px;
+    }
+
+    .family-page .moments-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+/* ==========================================
+   MOBILE
+========================================== */
+
+@media screen and (max-width: 600px) {
+.family-page .nav-search {
+    margin-top: 5px;
+}
+
+.family-page .search-box {
+    right: 50%;
+    transform: translateX(50%);
+}
+
+    body.family-page {
+        padding: 18px 10px;
+    }
+
+    .family-page .top-information {
+        font-size: 8px;
+        letter-spacing: 1px;
+    }
+
+    .family-page .navbar {
+        padding: 15px 18px;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    .family-page .logo {
+        font-size: 16px;
+    }
+
+    .family-page .nav-links {
+        justify-content: center;
+        gap: 12px;
+    }
+
+    .family-page .nav-links a {
+        font-size: 10px;
+    }
+
+    .family-page .family-hero {
+        padding: 60px 6% 45px;
+    }
+
+    .family-page .family-hero h1 {
+        font-size: 48px;
+    }
+
+    .family-page .family-hero-image {
+        height: 270px;
+        padding: 8px;
+    }
+
+    .family-page .family-intro {
+        padding: 60px 7%;
+    }
+
+    .family-page .family-intro h2 {
+        font-size: 36px;
+    }
+
+    .family-page .family-section {
+        padding: 45px 7%;
+    }
+
+    .family-page .family-heading h2 {
+        font-size: 36px;
+    }
+
+    .family-page .family-feature {
+        grid-template-columns: 1fr;
+        gap: 15px;
+        padding: 15px;
+    }
+
+    .family-page .family-photo {
+        height: 300px;
+    }
+
+    .family-page .family-description {
+        padding: 15px 8px;
+    }
+
+    .family-page .family-description h3 {
+        font-size: 31px;
+    }
+
+    .family-page .siblings-gallery {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .family-page .sibling-card img {
+        height: 300px;
+    }
+
+    .family-page .moments-grid {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .family-page .moment-card:nth-child(2) {
+        transform: none;
+    }
+
+    .family-page .moment-card img {
+        height: 280px;
+    }
+
+    .family-page .family-closing {
+        padding: 55px 15px;
+
+        }
+}
+/* ==========================================
+   FAMILY ANCHOR NAVIGATION
+========================================== */
+
+.family-page .family-anchor-nav {
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 12px;
+    margin: 0 auto;
+    padding: 0;
+    background: transparent;
+}
+
+.family-page .family-anchor-nav a {
+    text-decoration: none;
+    color: #F8F4EE;
+    background: #795F4C;
+    border: 1px solid #795F4C;
+    border-radius: 30px;
+    padding: 12px 23px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1px;
+    transition: .3s ease;
+}
+
+.family-page .family-anchor-nav a:hover {
+    background: #3B2C24;
+    border-color: #3B2C24;
+    color: #F8F4EE;
+}
+/* MOBILE */
+
+@media screen and (max-width: 600px) {
+    .family-page .family-anchor-nav {
+        gap: 10px;
+        padding: 20px 12px;
+    }
+
+    .family-page .family-anchor-nav a {
+        padding: 10px 17px;
+        font-size: 9px;
+    }
+}
+
+
+/* ANCHOR SECTION SPACING */
+
+.family-page .family-section {
+    scroll-margin-top: 30px;
+}
+
+/* ==========================================
+   FRIENDS GALLERY - FLOATING POLAROIDS
+========================================== */
+
+.family-page .friends-gallery {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 45px;
+    padding: 55px 20px 65px;
+    margin-top: 25px;
+}
+
+/* POLAROID FRAME */
+
+.family-page .friend-card {
+    position: relative;
+    width: 270px;
+    padding: 13px 13px 23px;
+    box-sizing: border-box;
+    background: #FFFCF8;
+    border: 1px solid #E8DED2;
+    box-shadow:
+        0 8px 18px rgba(59,44,36,.12),
+        0 2px 5px rgba(59,44,36,.06);
+    text-align: center;
+    transition: transform .4s ease, box-shadow .4s ease;
+    animation: polaroidFloat 4s ease-in-out infinite;
+}
+
+/* DIFFERENT ANGLES */
+
+.family-page .friend-card:nth-child(1) {
+    transform: rotate(-5deg);
+    animation-delay: 0s;
+}
+
+.family-page .friend-card:nth-child(2) {
+    transform: rotate(3deg) translateY(-15px);
+    animation-delay: .7s;
+}
+
+.family-page .friend-card:nth-child(3) {
+    transform: rotate(-3deg);
+    animation-delay: 1.4s;
+}
+
+.family-page .friend-card:nth-child(4) {
+    transform: rotate(4deg) translateY(-10px);
+    animation-delay: 2.1s;
+}
+
+/* POLAROID IMAGE */
+
+.family-page .friend-card img {
+    display: block;
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    background: #E8DED2;
+}
+
+/* HANDWRITTEN CAPTION */
+
+.family-page .friend-card p {
+    font-family: 'Allura', cursive;
+    font-size: 27px;
+    line-height: 1.2;
+    color: #795F4C;
+    margin: 15px 3px 0;
+}
+
+/* POLAROID DECORATIVE TAPE */
+
+.family-page .friend-card::before {
+    content: "";
+    position: absolute;
+    top: -13px;
+    left: 50%;
+    transform: translateX(-50%) rotate(-3deg);
+    width: 75px;
+    height: 23px;
+    background: rgba(196,174,153,.65);
+    z-index: 2;
+}
+
+/* FLOATING ANIMATION */
+
+@keyframes polaroidFloat {
+    0%, 100% {
+        translate: 0 0;
+    }
+
+    50% {
+        translate: 0 -9px;
+    }
+}
+
+/* HOVER EFFECT */
+
+.family-page .friend-card:hover {
+    animation-play-state: paused;
+    transform: rotate(0deg) translateY(-12px) scale(1.06);
+    box-shadow: 0 18px 35px rgba(59,44,36,.2);
+    z-index: 5;
+}
+
+/* RESPONSIVE */
+
+@media screen and (max-width: 900px) {
+    .family-page .friends-gallery {
+        gap: 35px;
+    }
+
+    .family-page .friend-card {
+        width: 235px;
+    }
+}
+
+@media screen and (max-width: 600px) {
+    .family-page .friends-gallery {
+        gap: 30px;
+        padding: 35px 15px;
+    }
+
+    .family-page .friend-card {
+        width: min(260px, 100%);
+    }
+
+    .family-page .friend-card img {
+        height: 300px;
+    }
+}
+
+/* REDUCED MOTION */
+
+@media (prefers-reduced-motion: reduce) {
+    .family-page .friend-card {
+        animation: none;
+    }
+}
